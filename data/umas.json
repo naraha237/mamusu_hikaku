@@ -1,8 +1,8 @@
 {
   "source": "GameTora",
   "sourceUrl": "https://gametora.com/umamusume/characters",
-  "fetchedAt": "2026-11-22T04:42:04.072Z",
-  "gametoraVersion": "7500a994",
+  "fetchedAt": "2026-12-01T08:32:43.983Z",
+  "gametoraVersion": "4e851b6e",
   "cards": [
     {"cardId":100101,"charId":1001,"name":"スペシャルウィーク","outfit":"スペシャルドリーマー"},
     {"cardId":100102,"charId":1001,"name":"スペシャルウィーク","outfit":"ほっぴん♪ビタミンハート"},
@@ -246,6 +246,7 @@
     {"cardId":111001,"charId":1110,"name":"シーザリオ","outfit":"Future Weaver"},
     {"cardId":111002,"charId":1110,"name":"シーザリオ","outfit":"Twinbell Queen"},
     {"cardId":111101,"charId":1111,"name":"エアメサイア","outfit":"Inherited Hope"},
+    {"cardId":111102,"charId":1111,"name":"エアメサイア","outfit":"ソアー・ウィズ・ドリームズ"},
     {"cardId":111201,"charId":1112,"name":"デアリングハート","outfit":"Daring Darling!"},
     {"cardId":111301,"charId":1113,"name":"フサイチパンドラ","outfit":"Assorted Cuteness♡"},
     {"cardId":111302,"charId":1113,"name":"フサイチパンドラ","outfit":"Snatchin' Hearts ♡"},
@@ -259,6 +260,7 @@
     {"cardId":111902,"charId":1119,"name":"ドリームジャーニー","outfit":"雪白の夢路"},
     {"cardId":112001,"charId":1120,"name":"カルストンライトオ","outfit":"真実一路"},
     {"cardId":112101,"charId":1121,"name":"デュランダル","outfit":"Chevalier fidèle"},
+    {"cardId":112102,"charId":1121,"name":"デュランダル","outfit":"Décoration sacrée"},
     {"cardId":112401,"charId":1124,"name":"バブルガムフェロー","outfit":"POPPING!"},
     {"cardId":112402,"charId":1124,"name":"バブルガムフェロー","outfit":"暁光"},
     {"cardId":112701,"charId":1127,"name":"フェノーメノ","outfit":"義心の黒焔"},
