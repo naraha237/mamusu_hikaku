@@ -4,7 +4,7 @@
   "license": "CC BY-SA",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "スキルのデータは Umamusume Wiki(https://umamusu.wiki/Game:List_of_Skills、CC BY-SA)と GameTora(https://gametora.com/umamusume/skills)の内容を加工して利用しています。",
-  "fetchedAt": "2026-12-01T08:32:44.429Z",
+  "fetchedAt": "2026-12-02T15:06:33.537Z",
   "sourceLastModified": "Sun, 01 Nov 2026 20:57:38 GMT",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "url": "https://gametora.com/umamusume/skills"
     }
   ],
-  "gametoraVersion": "4e851b6e",
+  "gametoraVersion": "9d076638",
   "skills": [
     {"id":"110031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"unique","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":0,"iconId":20013,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
     {"id":"910031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"inherited","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":200,"iconId":20011,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
@@ -930,7 +930,7 @@
     {"id":"103802111","nameJa":"#カレンに染まってみる？","nameEn":"#ThinkOfMe","type":"evolved","description":"レース序盤のどこかで前方だと速度がわずかに上がり後ろのウマ娘の速度を下げる＜短距離＞","sp":0,"iconId":30016,"limits":{"distance":["sprint"]},"cond":"distance_type==1&phase_random==0&order_rate<=50&accumulatetime>=5","kana":"#カレンニソマッテミル？"},
     {"id":"103802211","nameJa":"#ビューティースプリント","nameEn":"#BeautifulSprint","type":"evolved","description":"レース終盤のどこかで加速力が上がり視野がわずかに広くなる＜短距離＞","sp":0,"iconId":20046,"limits":{"distance":["sprint"]},"cond":"distance_type==1&phase_random==2"},
     {"id":"103901111","nameJa":"ノンストッププリンセス","nameEn":"Unstoppable Princess","type":"evolved","description":"ラストスパートの最中なら前が塞がれた時加速力がすごく上がりコース取りが少しうまくなる","sp":0,"iconId":20046,"cond":"infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1"},
-    {"id":"103901211","nameJa":"暴れ龍","nameEn":"Rising Road Rage","type":"evolved","description":"最終コーナーで外から追い抜くと速度が上がり加速力がわずかに上がる＜作戦・差し＞","sp":0,"iconId":20016,"limits":{"style":["late"]},"cond":"running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0","kana":"アバレリュウ"},
+    {"id":"103901211","nameJa":"暴れ龍","nameEn":"Raging Dragon","type":"evolved","description":"最終コーナーで外から追い抜くと速度が上がり加速力がわずかに上がる＜作戦・差し＞","sp":0,"iconId":20016,"limits":{"style":["late"]},"cond":"running_style==3&is_finalcorner==1&corner!=0&is_behind_in==1&change_order_onetime<0","kana":"アバレリュウ"},
     {"id":"104001111","nameJa":"先見の明","nameEn":"Pristine Foresight","type":"evolved","description":"レース中盤が迫ったどこかで後方だと持久力を回復して速度が少し上がり前のウマ娘の速度を少し下げる＜マイル＞","sp":0,"iconId":20026,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_laterhalf_random==0&order_rate>50","kana":"センケンノアキラ"},
     {"id":"104001211","nameJa":"ランウェイの主役","nameEn":"Star of the Runway","type":"evolved","description":"レース終盤始めのどこかで中団以降だと加速力が上がり視野がわずかに広くなる＜作戦・差し＞","sp":0,"iconId":20046,"limits":{"style":["late"]},"cond":"running_style==3&phase_firsthalf_random==2&order_rate>=40","kana":"ランウェイノシュヤク"},
     {"id":"104002111","nameJa":"鮮やかな布陣","nameEn":"Golden Formation","type":"evolved","description":"レース序盤のどこかで後方だと前のウマ娘の加速力を下げ自分の持久力をわずかに回復する＜マイル＞","sp":0,"iconId":30026,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_random==0&order_rate>50&accumulatetime>=3","kana":"アザヤカナフジン"},
