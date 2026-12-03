@@ -4,7 +4,7 @@
   "license": "CC BY-SA",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "スキルのデータは Umamusume Wiki(https://umamusu.wiki/Game:List_of_Skills、CC BY-SA)と GameTora(https://gametora.com/umamusume/skills)の内容を加工して利用しています。",
-  "fetchedAt": "2026-12-02T15:06:33.537Z",
+  "fetchedAt": "2026-12-03T19:31:11.626Z",
   "sourceLastModified": "Sun, 01 Nov 2026 20:57:38 GMT",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "url": "https://gametora.com/umamusume/skills"
     }
   ],
-  "gametoraVersion": "9d076638",
+  "gametoraVersion": "33292c7e",
   "skills": [
     {"id":"110031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"unique","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":0,"iconId":20013,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
     {"id":"910031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"inherited","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":200,"iconId":20011,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
@@ -997,7 +997,7 @@
     {"id":"106401211","nameJa":"神逃げの心得","nameEn":"Breakaway on Lock","type":"evolved","description":"レース中盤のどこかで先頭にいるとき後ろのウマ娘との差が1バ身以上だとしばらくの間速度が上がる＜長距離＞","sp":0,"iconId":20016,"limits":{"distance":["long"]},"cond":"distance_type==4&phase_random==1&bashin_diff_behind>=1&order==1","kana":"カミニゲノココロエ"},
     {"id":"106501111","nameJa":"マジ爆上げっしょ！","nameEn":"LOL I'm on FIRE!","type":"evolved","description":"レース中盤のどこかで前方だとしばらくの間速度が上がる＜マイル＞","sp":0,"iconId":20016,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_random==1&order_rate<=50","kana":"マジ爆アゲッショ！"},
     {"id":"106501211","nameJa":"とりまやったれ～！","nameEn":"DW I'm on It!","type":"evolved","description":"レース終盤が迫ったどこかで前方だとしばらくの間速度が上がる＜マイル＞","sp":0,"iconId":20016,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_laterhalf_random==1&order_rate<=50"},
-    {"id":"106601111","nameJa":"出力1000万%！！","nameEn":"1000% Output!","type":"evolved","description":"レース中盤始めのどこかで持久力をすごく使って速度がものすごく上がる＜作戦・逃げ＞","sp":0,"iconId":20016,"limits":{"style":["front"]},"cond":"phase_firsthalf_random==1&running_style==1","kana":"シュツリョク1000マン%！！"},
+    {"id":"106601111","nameJa":"出力1000万%！！","nameEn":"10000000% OUTPUT!","type":"evolved","description":"レース中盤始めのどこかで持久力をすごく使って速度がものすごく上がる＜作戦・逃げ＞","sp":0,"iconId":20016,"limits":{"style":["front"]},"cond":"phase_firsthalf_random==1&running_style==1","kana":"シュツリョク1000マン%！！"},
     {"id":"106601211","nameJa":"ターボについてこーい！","nameEn":"Turbo's Leadin' the Charge!","type":"evolved","description":"スタート時に加速力がすごく上がる＜作戦・逃げ＞","sp":0,"iconId":20046,"limits":{"style":["front"]},"cond":"running_style==1&always==1"},
     {"id":"106701111","nameJa":"金剛不壊","nameEn":"Indestructable","type":"evolved","description":"レース中盤が迫ったどこかで中団以降だと持久力を回復し速度がわずかに上がる＜作戦・差し＞","sp":0,"iconId":20026,"limits":{"style":["late"]},"cond":"running_style==3&phase_laterhalf_random==0&order_rate>=40","kana":"コンゴウフエ"},
     {"id":"106701211","nameJa":"右回りの輪舞曲","nameEn":"Rondo to the Right","type":"evolved","description":"右回りコースならスピードとパワーがすごく上がる","sp":0,"iconId":10016,"cond":"rotation==1","kana":"ミギマワリノリンブキョク"},
