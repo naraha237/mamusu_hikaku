@@ -1,23 +1,8 @@
 {
   "source": "ウマ娘 プリティーダービー 公式ポータルサイト",
   "sourceUrl": "https://umamusume.jp/news/",
-  "fetchedAt": "2026-12-22T23:03:11.331Z",
+  "fetchedAt": "2026-12-24T22:50:53.868Z",
   "events": [
-    {
-      "name": "リーグ オブ ヒーローズ",
-      "sourceId": 3545,
-      "sourceTitle": "レースイベント「リーグ オブ ヒーローズ」開催！",
-      "start": "2026-11-22T12:00:00+09:00",
-      "end": "2026-12-01T11:59:00+09:00",
-      "course": {
-        "text": "京都 芝 3000m(長距離) 右・外 秋 昼",
-        "surface": "turf",
-        "distance": "long",
-        "meters": 3000,
-        "place": "京都"
-      },
-      "when": "5月下旬"
-    },
     {
       "name": "チャンピオンズミーティングCLASSIC",
       "when": "1/7",
@@ -80,6 +65,17 @@
         "text": "芝 中距離",
         "surface": "turf",
         "distance": "medium"
+      }
+    },
+    {
+      "name": "リーグ オブ ヒーローズ",
+      "when": "5月下旬",
+      "sourceId": 3604,
+      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "course": {
+        "text": "芝 長距離",
+        "surface": "turf",
+        "distance": "long"
       }
     }
   ]
