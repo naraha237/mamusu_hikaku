@@ -1,8 +1,8 @@
 {
   "source": "GameTora",
   "sourceUrl": "https://gametora.com/umamusume/characters",
-  "fetchedAt": "2026-12-01T08:32:43.983Z",
-  "gametoraVersion": "4e851b6e",
+  "fetchedAt": "2026-12-29T01:51:30.447Z",
+  "gametoraVersion": "dd846bf0",
   "cards": [
     {"cardId":100101,"charId":1001,"name":"スペシャルウィーク","outfit":"スペシャルドリーマー"},
     {"cardId":100102,"charId":1001,"name":"スペシャルウィーク","outfit":"ほっぴん♪ビタミンハート"},
@@ -212,6 +212,7 @@
     {"cardId":108901,"charId":1089,"name":"シュヴァルグラン","outfit":"Grand itinéraire"},
     {"cardId":108902,"charId":1089,"name":"シュヴァルグラン","outfit":"夏凪ネイビードロップ"},
     {"cardId":109001,"charId":1090,"name":"ヴィルシーナ","outfit":"Le beau sommet"},
+    {"cardId":109002,"charId":1090,"name":"ヴィルシーナ","outfit":"青藍なるアネモネ"},
     {"cardId":109101,"charId":1091,"name":"ヴィブロス","outfit":"Voyage étincelant"},
     {"cardId":109102,"charId":1091,"name":"ヴィブロス","outfit":"Éclat d'été"},
     {"cardId":109201,"charId":1092,"name":"ダンツフレーム","outfit":"まんなか◎スポットライト"},
@@ -255,6 +256,7 @@
     {"cardId":111601,"charId":1116,"name":"ジェンティルドンナ","outfit":"Regina dei fiori"},
     {"cardId":111602,"charId":1116,"name":"ジェンティルドンナ","outfit":"La dama perfetta"},
     {"cardId":111701,"charId":1117,"name":"ウインバリアシオン","outfit":"ドラマティック・チュチュ"},
+    {"cardId":111702,"charId":1117,"name":"ウインバリアシオン","outfit":"レゾルート・スワン"},
     {"cardId":111801,"charId":1118,"name":"アドマイヤグルーヴ","outfit":"Glacial Queen"},
     {"cardId":111901,"charId":1119,"name":"ドリームジャーニー","outfit":"夢路のよすが"},
     {"cardId":111902,"charId":1119,"name":"ドリームジャーニー","outfit":"雪白の夢路"},

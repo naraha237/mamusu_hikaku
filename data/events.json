@@ -1,13 +1,13 @@
 {
   "source": "ウマ娘 プリティーダービー 公式ポータルサイト",
   "sourceUrl": "https://umamusume.jp/news/",
-  "fetchedAt": "2026-12-24T22:50:53.868Z",
+  "fetchedAt": "2026-12-29T01:51:33.013Z",
   "events": [
     {
       "name": "チャンピオンズミーティングCLASSIC",
       "when": "1/7",
-      "sourceId": 3604,
-      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
       "course": {
         "text": "東京 芝 2400m(中距離) 左 冬 晴 良 昼",
         "surface": "turf",
@@ -19,10 +19,10 @@
     {
       "name": "チャンピオンズミーティングLONG",
       "when": "1/26",
-      "sourceId": 3604,
-      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
       "course": {
-        "text": "中山 芝 2500m(長距離)右・内 冬 晴 良 昼",
+        "text": "中山 芝 2500m(長距離) 右・内 冬 晴 良 昼",
         "surface": "turf",
         "distance": "long",
         "meters": 2500,
@@ -32,8 +32,8 @@
     {
       "name": "リーグ オブ ヒーローズ",
       "when": "2/17",
-      "sourceId": 3604,
-      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
       "course": {
         "text": "船橋 ダート 2400m(中距離) 左 冬 昼",
         "surface": "dirt",
@@ -45,12 +45,14 @@
     {
       "name": "チャンピオンズミーティングMILE",
       "when": "3月下旬",
-      "sourceId": 3604,
-      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
       "course": {
-        "text": "芝 マイル",
+        "text": "東京 芝 1600m(マイル) 左 春 晴 良 昼",
         "surface": "turf",
-        "distance": "mile"
+        "distance": "mile",
+        "meters": 1600,
+        "place": "東京"
       },
       "rules": [
         "デバフなし"
@@ -59,8 +61,8 @@
     {
       "name": "チャンピオンズミーティングCLASSIC",
       "when": "4月下旬",
-      "sourceId": 3604,
-      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
       "course": {
         "text": "芝 中距離",
         "surface": "turf",
@@ -70,13 +72,27 @@
     {
       "name": "リーグ オブ ヒーローズ",
       "when": "5月下旬",
-      "sourceId": 3604,
-      "sourceTitle": "1月～5月対戦レースイベントの日程案内および調整に伴う対応について",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
       "course": {
         "text": "芝 長距離",
         "surface": "turf",
         "distance": "long"
       }
+    },
+    {
+      "name": "チャンピオンズミーティングCLASSIC",
+      "when": "6月下旬",
+      "sourceId": 3619,
+      "sourceTitle": "1月～6月対戦レースイベント",
+      "course": {
+        "text": "芝 中距離",
+        "surface": "turf",
+        "distance": "medium"
+      },
+      "rules": [
+        "デバフなし"
+      ]
     }
   ]
 }

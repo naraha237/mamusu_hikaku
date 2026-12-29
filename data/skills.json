@@ -4,7 +4,7 @@
   "license": "CC BY-SA",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "スキルのデータは Umamusume Wiki(https://umamusu.wiki/Game:List_of_Skills、CC BY-SA)と GameTora(https://gametora.com/umamusume/skills)の内容を加工して利用しています。",
-  "fetchedAt": "2026-12-27T22:14:02.033Z",
+  "fetchedAt": "2026-12-29T01:51:30.798Z",
   "sourceLastModified": "Fri, 18 Dec 2026 09:19:12 GMT",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "url": "https://gametora.com/umamusume/skills"
     }
   ],
-  "gametoraVersion": "203af21b",
+  "gametoraVersion": "dd846bf0",
   "skills": [
     {"id":"110031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"unique","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":0,"iconId":20013,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
     {"id":"910031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"inherited","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":200,"iconId":20011,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
@@ -2272,6 +2272,25 @@
     {"id":"111901121","nameJa":"暮れに刻む誉れ","nameEn":"Glory Etched at Year's End","type":"evolved","description":"中山の2500mならスピードとパワーが上がる、その後残り1000mまで後方をキープするとラストスパートの最中なら加速力がわずかに上がる＜作戦・追込＞","sp":0,"iconId":10016,"cond":"track_id==10005&course_distance==2500&running_style==4@is_lastspurt==1","kana":"クレニキザムホマレ"},
     {"id":"112102111","nameJa":"エクラドレの剣閃","nameEn":"Lame à l'éclat doré","type":"evolved","description":"レース終盤のどこかで加速力がすごく上がる、または全開スパート発動時にしばらくの間前に出る＜短距離/マイル＞","sp":0,"iconId":20046,"cond":"is_run_at_full_speed==1@phase_random==2","kana":"エクラドレノケン閃"},
     {"id":"112102211","nameJa":"聖なるサーベラージュ","nameEn":"Sabrage de Noël","type":"evolved","description":"レース終盤以降に追い抜こうとすると加速力がすごく上がる、または全開スパート発動時にしばらくの間前に出る＜短距離/マイル＞","sp":0,"iconId":20046,"cond":"is_run_at_full_speed==1@phase>=2&is_overtake==1","kana":"セイナルサーベラージュ"},
+    {"id":"110901","nameJa":"高雅たれ、不撓たれ","nameEn":"Ever Elegant, Ever Unyielding","type":"unique","description":"レース中盤に先団で詰め寄られると速度が少し上がる、中距離レースならその後最終盤で詰め寄られると少しの間少し前に出る","sp":0,"iconId":20013,"cond":"phase==1&order_rate<=40&overtake_target_time>=2@is_activate_other_skill_detail==1&distance_type==3&phase==3&overtake_target_time>=2","kana":"コウガタレ、フトウタレ"},
+    {"id":"910901","nameJa":"高雅たれ、不撓たれ","nameEn":"Ever Elegant, Ever Unyielding","type":"inherited","description":"レース中盤に先団で詰め寄られると速度が少し上がる、中距離レースならその後最終盤で詰め寄られると少しの間少し前に出る","sp":200,"iconId":20011,"cond":"phase==1&order_rate<=40&overtake_target_time>=2@is_activate_other_skill_detail==1&distance_type==3&phase==3&overtake_target_time>=2","kana":"コウガタレ、フトウタレ"},
+    {"id":"111171","nameJa":"舞いて踊りて天翔けの夢","nameEn":"Dreams of Dancing Across the Sky","type":"unique","description":"最終コーナー前の第3コーナーのどこかで中団以降だと短い間少し前に出る2000m以上のレースならその後最終コーナーのどこかで短い間すごく前に出る","sp":0,"iconId":20013,"cond":"corner_random==3&order_rate>=40@is_activate_other_skill_detail==1&course_distance>=2000&is_finalcorner_random==1","kana":"マイテオドリテテンカケノユメ"},
+    {"id":"911171","nameJa":"舞いて踊りて天翔けの夢","nameEn":"Dreams of Dancing Across the Sky","type":"inherited","description":"最終コーナー前の第3コーナーのどこかで中団以降だと短い間少し前に出る2000m以上のレースならその後最終コーナーのどこかで短い間すごく前に出る","sp":200,"iconId":20011,"cond":"corner_random==3&order_rate>=40","kana":"マイテオドリテテンカケノユメ"},
+    {"id":"204841","nameJa":"新風の旗印","nameEn":"Banner of a New Wind","type":"rare","description":"レース中盤のどこかで前方だとしばらくの間速度が少し上がる＜中距離＞","sp":160,"iconId":20012,"limits":{"distance":["medium"]},"cond":"distance_type==3&phase_random==1&order_rate<=50","family":"204841","kana":"シンプウノハタジルシ"},
+    {"id":"204842","nameJa":"先触れ","nameEn":"Herald","type":"normal","description":"レース中盤のどこかで前方だとしばらくの間速度がちょっと上がる＜中距離＞","sp":160,"iconId":20011,"limits":{"distance":["medium"]},"cond":"distance_type==3&phase_random==1&order_rate<=50","family":"204841","kana":"サキブレ"},
+    {"id":"204852","nameJa":"芝直線◎","nameEn":"Turf Straights ◎","type":"normal","description":"いずれかの直線のどこかで速度が少し上がる＜芝＞","sp":110,"iconId":20011,"limits":{"surface":["turf"]},"cond":"ground_type==1&straight_random==1","family":"204852","kana":"シバチョクセン◎"},
+    {"id":"204853","nameJa":"芝直線○","nameEn":"Turf Straights ○","type":"normal","description":"いずれかの直線のどこかで速度がわずかに上がる＜芝＞","sp":100,"iconId":20011,"limits":{"surface":["turf"]},"cond":"ground_type==1&straight_random==1","family":"204852","kana":"シバチョクセン○"},
+    {"id":"204862","nameJa":"芝コーナー◎","nameEn":"Turf Corners ◎","type":"normal","description":"いずれかのコーナーのどこかで速度が少し上がる＜芝＞","sp":110,"iconId":20011,"limits":{"surface":["turf"]},"cond":"ground_type==1&all_corner_random==1","family":"204862","kana":"シバコーナー◎"},
+    {"id":"204863","nameJa":"芝コーナー○","nameEn":"Turf Corners ○","type":"normal","description":"いずれかのコーナーのどこかで速度がわずかに上がる＜芝＞","sp":100,"iconId":20011,"limits":{"surface":["turf"]},"cond":"ground_type==1&all_corner_random==1","family":"204862","kana":"シバコーナー○"},
+    {"id":"204901","nameJa":"万事快調","nameEn":"Running Like Clockwork","type":"rare","description":"レース終盤が迫ったどこかで中団以降だと速度が上がる","sp":180,"iconId":20012,"cond":"phase_laterhalf_random==1&order_rate>=40","family":"204901","kana":"バンジカイチョウ"},
+    {"id":"204902","nameJa":"手ごたえ上々","nameEn":"Feels Just Right","type":"normal","description":"レース終盤が迫ったどこかで中団以降だと速度がわずかに上がる","sp":180,"iconId":20011,"cond":"phase_laterhalf_random==1&order_rate>=40","family":"204901","kana":"テゴタエジョウ々"},
+    {"id":"204951","nameJa":"沸き立つ感情","nameEn":"Surging Emotions","type":"rare","description":"レース後半のどこかで前に出る＜作戦・追込＞","sp":180,"iconId":20012,"limits":{"style":["end"]},"cond":"running_style==4&distance_rate_after_random==50","family":"204951","kana":"ワキタツカンジョウ"},
+    {"id":"204952","nameJa":"想いのままに","nameEn":"As My Heart Desires","type":"normal","description":"レース後半のどこかでわずかに前に出る＜作戦・追込＞","sp":180,"iconId":20011,"limits":{"style":["end"]},"cond":"running_style==4&distance_rate_after_random==50","family":"204951","kana":"オモイノママニ"},
+    {"id":"108401221","nameJa":"我が神話に陶酔せよ","nameEn":"Drink Deep of My Legend","type":"evolved","description":"東京の2400mのレースならスピードとパワーが上がる、その後最終コーナー前の第3コーナーのどこかで後方だと少し前に出る＜作戦・追込＞","sp":0,"iconId":10016,"cond":"track_id==10006&course_distance==2400&running_style==4@is_activate_other_skill_detail==1&corner_random==3&order_rate>=50","kana":"ワガシンワニトウスイセヨ"},
+    {"id":"109002111","nameJa":"雲上の杜若","nameEn":"Iris Above the Clouds","type":"evolved","description":"レース後半に追い抜くか近寄られるとしばらくの間速度が上がる＜逃げ/先行＞","sp":0,"iconId":20016,"cond":"distance_rate>=50&change_order_onetime<0@distance_rate>=50&overtake_target_time>=1","kana":"ウンジョウノカキツバタ"},
+    {"id":"109002211","nameJa":"焔蝶乱舞","nameEn":"Wild Dance of Fiery Butterflies","type":"evolved","description":"レース終盤始めのどこかでしばらくの間前に出る＜マイル/中距離＞","sp":0,"iconId":20016,"cond":"phase_firsthalf_random==2","kana":"ホノオチョウランブ"},
+    {"id":"111702111","nameJa":"不滅の熾火","nameEn":"Undying Embers","type":"evolved","description":"2000m以上のレースならラストスパートの最中にすごく前に出る＜追込・芝＞","sp":0,"iconId":20016,"limits":{"style":["end"],"surface":["turf"]},"cond":"running_style==4&course_distance>=2000&is_lastspurt==1&ground_type==1","kana":"フメツノオキビ"},
+    {"id":"111702211","nameJa":"燎原に舞う白鳥","nameEn":"Swan Dance over Fields of Fire","type":"evolved","description":"レース後半のどこかですごく前に出る＜作戦・追込＞","sp":0,"iconId":20016,"limits":{"style":["end"]},"cond":"running_style==4&distance_rate_after_random==50","kana":"リョウゲンニマウハクチョウ"},
     {"id":"901411","nameJa":"光れ！弾けろ！超新星爆発！","type":"inherited","description":"レース後半に速度をちょっと上げ続ける2000m以上のレースならその後ラストスパートの最中に短い間加速力がちょっと上がる＜逃げ/先行＞","sp":200,"kana":"ヒカレ！ハジケロ！チョウシンセイバクハツ！"},
     {"id":"911091","nameJa":"ずっとずっと輝いて","type":"inherited","description":"トリプルティアラのコースだと終盤以降のコーナーで少しの間ちょっと前に出る","sp":200,"kana":"ズットズットカガヤイテ"},
     {"id":"901351","nameJa":"黄金を訪ねて","type":"inherited","description":"レース後半に速度をちょっと上げ続ける2000m以上のレースならその後ラストスパートの最中に短い間加速力がちょっと上がる＜差し/追込＞","sp":200,"kana":"オウゴンヲタズネテ"}
