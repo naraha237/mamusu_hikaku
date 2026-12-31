@@ -1,8 +1,8 @@
 {
   "source": "GameTora",
   "sourceUrl": "https://gametora.com/umamusume/characters",
-  "fetchedAt": "2026-12-29T01:51:30.447Z",
-  "gametoraVersion": "dd846bf0",
+  "fetchedAt": "2026-12-31T23:34:15.155Z",
+  "gametoraVersion": "eb3f5c9c",
   "cards": [
     {"cardId":100101,"charId":1001,"name":"スペシャルウィーク","outfit":"スペシャルドリーマー"},
     {"cardId":100102,"charId":1001,"name":"スペシャルウィーク","outfit":"ほっぴん♪ビタミンハート"},
@@ -281,7 +281,8 @@
     {"cardId":114301,"charId":1143,"name":"ヴィクトワールピサ","outfit":"Lueur Angélique"},
     {"cardId":114401,"charId":1144,"name":"ローズキングダム","outfit":"Éclat de Roseraie"},
     {"cardId":114501,"charId":1145,"name":"ルーラーシップ","outfit":"Monochrome GM"},
-    {"cardId":114901,"charId":1149,"name":"ファレノプシス","outfit":"絶佳の暁闇"}
+    {"cardId":114901,"charId":1149,"name":"ファレノプシス","outfit":"絶佳の暁闇"},
+    {"cardId":115201,"charId":1152,"name":"モーリス","outfit":"Radiant Hero"}
   ],
   "ranks": [
     {"min":0,"name":"G"},

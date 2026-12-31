@@ -4,7 +4,7 @@
   "license": "CC BY-SA",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "スキルのデータは Umamusume Wiki(https://umamusu.wiki/Game:List_of_Skills、CC BY-SA)と GameTora(https://gametora.com/umamusume/skills)の内容を加工して利用しています。",
-  "fetchedAt": "2026-12-29T23:34:25.111Z",
+  "fetchedAt": "2026-12-31T23:34:15.559Z",
   "sourceLastModified": "Fri, 18 Dec 2026 09:19:12 GMT",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "url": "https://gametora.com/umamusume/skills"
     }
   ],
-  "gametoraVersion": "79164a62",
+  "gametoraVersion": "eb3f5c9c",
   "skills": [
     {"id":"110031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"unique","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":0,"iconId":20013,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
     {"id":"910031","nameJa":"絶対は、ボクだ","nameEn":"Certain Victory","type":"inherited","description":"最終コーナー以降に5番手以内で追いすがっていると最終直線にいるとき不屈の闘志で速度がすごく上がる","sp":200,"iconId":20011,"cond":"is_last_straight==1","kana":"ゼッタイハ、ボクダ"},
@@ -2291,6 +2291,16 @@
     {"id":"109002211","nameJa":"焔蝶乱舞","nameEn":"Wild Dance of Fiery Butterflies","type":"evolved","description":"レース終盤始めのどこかでしばらくの間前に出る＜マイル/中距離＞","sp":0,"iconId":20016,"cond":"phase_firsthalf_random==2","kana":"ホノオチョウランブ"},
     {"id":"111702111","nameJa":"不滅の熾火","nameEn":"Undying Embers","type":"evolved","description":"2000m以上のレースならラストスパートの最中にすごく前に出る＜追込・芝＞","sp":0,"iconId":20016,"limits":{"style":["end"],"surface":["turf"]},"cond":"running_style==4&course_distance>=2000&is_lastspurt==1&ground_type==1","kana":"フメツノオキビ"},
     {"id":"111702211","nameJa":"燎原に舞う白鳥","nameEn":"Swan Dance over Fields of Fire","type":"evolved","description":"レース後半のどこかですごく前に出る＜作戦・追込＞","sp":0,"iconId":20016,"limits":{"style":["end"]},"cond":"running_style==4&distance_rate_after_random==50","kana":"リョウゲンニマウハクチョウ"},
+    {"id":"101521","nameJa":"一心一意","nameEn":"","type":"unique","description":"中盤のコーナーで中団以降で競り合うと終盤以降かつ最終コーナー後半以降に加速力が上がる、「超集中」が発動していると条件を無視して終盤に発動する","sp":0,"iconId":20043,"cond":"phase==2&is_used_skill_id==205002@phase>=2&is_finalcorner_laterhalf==1@phase>=2&is_finalcorner==1&corner==0","kana":"イッシンイチイ"},
+    {"id":"901521","nameJa":"一心一意","nameEn":"","type":"inherited","description":"中盤のコーナーで中団以降で競り合うと終盤以降かつ最終コーナー後半以降に加速力が上がる、「超集中」が発動していると条件を無視して終盤に発動する","sp":200,"iconId":20041,"cond":"phase>=2&is_finalcorner_laterhalf==1@phase>=2&is_finalcorner==1&corner==0","kana":"イッシンイチイ"},
+    {"id":"204981","nameJa":"躍進の萌芽","nameEn":"","type":"rare","description":"レース序盤または中盤に追い抜かれるか競り合うと前に出る＜マイル＞","sp":180,"iconId":20012,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase<=1&change_order_onetime>0&accumulatetime>=5@distance_type==2&phase<=1&blocked_side_continuetime>=2&accumulatetime>=5","family":"204981","kana":"ヤクシンノホウガ"},
+    {"id":"204982","nameJa":"着実な一歩","nameEn":"","type":"normal","description":"レース序盤または中盤に追い抜かれるか競り合うとわずかに前に出る＜マイル＞","sp":180,"iconId":20011,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase<=1&change_order_onetime>0&accumulatetime>=5@distance_type==2&phase<=1&blocked_side_continuetime>=2&accumulatetime>=5","family":"204981","kana":"チャクジツナイチホ"},
+    {"id":"204991","nameJa":"積土成山","nameEn":"","type":"rare","description":"レース中盤のコーナーのどこかで速度が上がる＜マイル＞","sp":180,"iconId":20012,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_corner_random==1","family":"204991","kana":"セキドナリサン"},
+    {"id":"204992","nameJa":"研鑽の果て","nameEn":"","type":"normal","description":"レース中盤のコーナーのどこかで速度がわずかに上がる＜マイル＞","sp":180,"iconId":20011,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_corner_random==1","family":"204991","kana":"ケンサンノハテ"},
+    {"id":"205002","nameJa":"超集中","nameEn":"","type":"normal","description":"1600m～2000mのレースなら全ての基礎能力がわずかに上がる＜差し・芝＞","sp":280,"iconId":0,"limits":{"style":["late"],"surface":["turf"]},"cond":"running_style==3&ground_type==1&course_distance>=1600&course_distance<=2000","kana":"チョウシュウチュウ"},
+    {"id":"115201111","nameJa":"木の芽時の躍動","nameEn":"","type":"evolved","description":"レース序盤または中盤に追い抜かれるか競り合うと前に出る、「超集中」が発動していると、その後レース後半に少し前に出る＜マイル/中距離＞","sp":0,"iconId":20016,"cond":"phase<=1&change_order_onetime>0&accumulatetime>=5@phase<=1&blocked_side_continuetime>=2&accumulatetime>=5@is_activate_other_skill_detail==1&distance_rate>=50&is_used_skill_id==205002","kana":"キノメジノヤクドウ"},
+    {"id":"115201211","nameJa":"一念、傾注","nameEn":"","type":"evolved","description":"「超集中」が発動しているとレース中盤のコーナーのどこかでしばらくの間すごく前に出る＜マイル＞","sp":0,"iconId":20016,"limits":{"distance":["mile"]},"cond":"distance_type==2&phase_corner_random==1&is_used_skill_id==205002","kana":"イチネン、ケイチュウ"},
+    {"id":"115201221","nameJa":"坂を越え丘を越え、峰を越ゆ","nameEn":"","type":"evolved","description":"最終コーナーで前に出る「超集中」が発動しているとものすごく前に出る＜中距離＞","sp":0,"iconId":20016,"limits":{"distance":["medium"]},"cond":"distance_type==3&is_finalcorner==1&corner!=0&is_used_skill_id==205002@distance_type==3&is_finalcorner==1&corner!=0","kana":"サカヲコエオカヲコエ、ミネヲエツユ"},
     {"id":"901411","nameJa":"光れ！弾けろ！超新星爆発！","type":"inherited","description":"レース後半に速度をちょっと上げ続ける2000m以上のレースならその後ラストスパートの最中に短い間加速力がちょっと上がる＜逃げ/先行＞","sp":200,"kana":"ヒカレ！ハジケロ！チョウシンセイバクハツ！"},
     {"id":"911091","nameJa":"ずっとずっと輝いて","type":"inherited","description":"トリプルティアラのコースだと終盤以降のコーナーで少しの間ちょっと前に出る","sp":200,"kana":"ズットズットカガヤイテ"},
     {"id":"901351","nameJa":"黄金を訪ねて","type":"inherited","description":"レース後半に速度をちょっと上げ続ける2000m以上のレースならその後ラストスパートの最中に短い間加速力がちょっと上がる＜差し/追込＞","sp":200,"kana":"オウゴンヲタズネテ"}
